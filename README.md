@@ -48,8 +48,10 @@ LibraryMS/
 5. **Run** `Main.java`.
 
 ## Screenshots
+![Menu](screenshots/menu.png)
+![Issue book](screenshots/issue.png)
+![Overdue report](screenshots/overdue.png)
 
-_Add screenshots of the menu, issuing a book, and the overdue report here._
 
 ## Author
 
